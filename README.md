@@ -64,3 +64,4 @@ Adopt one habit from day one: keep the action log open in a second window on eve
 Lavague is an open source project maintained by its contributors. Windows, browser engine names, and any model provider references are trademarks of their respective owners. Behavior described here reflects the user's experience; check the project repository for current documentation.
 
 <!-- m:68d9d7c201 -->
+
